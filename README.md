@@ -127,7 +127,7 @@ These are representative examples. The script reports whether the expected categ
 
 ## Limitations
 
-Schema validation guarantees the structure and selected consistency rules, not the technical correctness of all AI-generated advice. The application does not execute generated code. If the API is unavailable or repeatedly produces invalid data, the application returns a typed failure instead of inventing a debugging result. Live Gemini testing has not been performed during project preparation; run it with your own API key before submission.
+Schema validation guarantees the structure and selected consistency rules, not the technical correctness of all AI-generated advice. The application does not execute generated code. If the API is unavailable or repeatedly produces invalid data, the application returns a typed failure instead of inventing a debugging result. Live Gemini API testing was successfully completed using the gemini-3.5-flash-lite model. All five live debugging test cases matched their expected error categories, and all 11 automated validation tests passed.
 
 ## References
 
